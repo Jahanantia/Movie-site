@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d8fd6"/>
+      <stop offset="1" stop-color="#bfe0f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <g fill="#2b3a55">
+    <rect x="20" y="160" width="80" height="240"/>
+    <rect x="110" y="90" width="70" height="310"/>
+    <polygon points="110,90 145,40 180,90"/>
+    <rect x="190" y="200" width="70" height="200"/>
+    <rect x="400" y="130" width="80" height="270"/>
+    <rect x="490" y="70" width="90" height="330"/>
+  </g>
+  <g fill="#9fc4e8" opacity="0.7">
+    <rect x="35" y="180" width="12" height="16"/><rect x="65" y="220" width="12" height="16"/>
+    <rect x="125" y="120" width="12" height="16"/><rect x="155" y="170" width="12" height="16"/>
+    <rect x="415" y="160" width="12" height="16"/><rect x="450" y="210" width="12" height="16"/>
+    <rect x="505" y="100" width="12" height="16"/><rect x="545" y="150" width="12" height="16"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9">
+    <line x1="600" y1="0" x2="420" y2="0"/>
+    <line x1="600" y1="0" x2="440" y2="80"/>
+    <line x1="600" y1="0" x2="490" y2="150"/>
+    <line x1="600" y1="0" x2="570" y2="180"/>
+    <line x1="600" y1="0" x2="600" y2="190"/>
+    <path d="M470 0 Q500 30 480 60 Q520 75 515 107 Q545 125 552 165 Q578 160 600 180"/>
+    <path d="M520 0 Q535 20 520 40 Q545 50 545 72 Q565 85 565 112 Q585 112 600 125"/>
+    <path d="M565 0 Q570 12 560 20 Q575 30 575 42 Q588 50 588 65 Q596 65 600 70"/>
+  </g>
+  <path d="M300 0 Q305 120 330 200" stroke="#ffffff" stroke-width="2" fill="none"/>
+  <circle cx="330" cy="205" r="8" fill="#c8102e"/>
+</svg>
